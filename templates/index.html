@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BlackHat Email Bomber</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💣 BlackHat Email Bomber by CyberGhost</h1>
+        <form method="POST">
+            <input name="your_email" placeholder="Your Gmail" required>
+            <input name="your_app_password" placeholder="Gmail App Password" required>
+            <input name="recipient_email" placeholder="Victim Email" required>
+            <input name="subject" placeholder="Email Subject" required>
+            <textarea name="body" placeholder="HTML Email Body" required></textarea>
+            <input name="count" type="number" placeholder="Number of Emails" required>
+            <button type="submit">🚀 Launch Attack</button>
+        </form>
+        {% if message %}
+            <p class="message">{{ message }}</p>
+        {% endif %}
+    </div>
+</body>
+</html>
